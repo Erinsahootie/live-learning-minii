@@ -54,7 +54,7 @@ python3 live_mini.py chat --save s.npz   # persist weights + buffer + hearing co
 python3 test_live_mini.py                # mechanism tests
 ```
 
-Nothing pushed; local prototype only.
+Prototype; first pushed 2026-12-23.
 
 ## Licence
 
